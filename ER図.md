@@ -7,7 +7,7 @@ erDiagram
     elected-court ||..o{ attendance : xxx
     court-info ||--o{ elected-court : xxx
 
-    user {
+    users {
         bigint id PK "ID"
         varchar name "名前"
         varchar nickname "ニックネーム"
