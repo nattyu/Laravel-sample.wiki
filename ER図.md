@@ -35,7 +35,7 @@ erDiagram
     }
     attendance {
         bigint id PK "ID"
-        bigint court_id FK "当選コートID"
+        bigint elected_court_id FK "当選コートID"
         bigint user_id FK "参加者ID"
         varchar attend_flg "参加可否"
         timestamp created_at "作成日時"
