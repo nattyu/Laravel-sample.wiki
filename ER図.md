@@ -18,7 +18,7 @@ erDiagram
     }
     elected-court {
         bigint id PK "ID"
-        bigint elected_member_ID FK "当選者ID"
+        bigint user_id FK "当選者ID"
         bigint court_id FK "コートID"
         varchar court_number "コート番号"
         varchar start_time "開始時間"
@@ -35,8 +35,8 @@ erDiagram
     }
     attendance {
         bigint id PK "ID"
-        bigint elected_court_id FK "当選コートID"
-        bigint attend_member_id FK "参加者ID"
+        bigint court_id FK "当選コートID"
+        bigint user_id FK "参加者ID"
         varchar attend_flg "参加可否"
         timestamp created_at "作成日時"
         timestamp updated_at "更新日時"
