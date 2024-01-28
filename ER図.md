@@ -21,8 +21,8 @@ erDiagram
         bigint elected_member_ID FK "当選者ID"
         bigint court_id FK "コートID"
         varchar court_number "コート番号"
-        timestamp start_time "開始時間"
-        timestamp end_time "終了時間"
+        varchar start_time "開始時間"
+        varchar end_time "終了時間"
         timestamp created_at "作成日時"
         timestamp updated_at "更新日時"
     }
